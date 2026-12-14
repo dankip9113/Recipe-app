@@ -1,0 +1,18 @@
+.list {
+  list-style: none;
+  max-width: 1200px;
+  margin: 24px auto;
+  padding: 0 20px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 24px;
+}
+
+.item {
+  flex: 0 1 320px;
+  min-width: 280px;
+  margin: 0;
+  padding: 0;
+}
